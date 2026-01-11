@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Category</title>
+
+  <!-- Nunito Sans Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header class="header">
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="Images/logo.png" alt="The Market Grocery">
+  </div>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" placeholder="Search product category">
+    <span class="search-icon">🔍</span>
+  </div>
+
+  <!-- RIGHT SIDE (Register / Icons) -->
+  <div class="header-right">
+
+    <!-- Register Button -->
+    <!-- <div class="register-btn" id="registerBtn">
+      <button onclick="goToRegister()">Register</button>
+    </div> -->
+
+    <!-- User Icons -->
+   <div class="user-icons" id="userIcons">
+
+      <img src="Images/girl 1.jfif" alt="User" class="user-avatar">
+      <span class="icon heart">♡</span>
+      <span class="icon cart">🛒</span>
+      <span class="icon bell">🔔</span>
+    </div>
+
+  </div>
+
+</header>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <a href="Index.html">Home</a>
+  <a href="Shopping.html">Shopping</a>
+  <a href="Categories.html">Categories</a>
+  <a href="Blogs.html">Blogs</a>
+  <a href="ContactUs.html">Contact us</a>
+  <a href="AboutUs.html">About us</a>
+</nav>
+
+
+
+
+
+
+<section class="categories-page">
+
+  <!-- LEFT FILTER SECTION -->
+  <aside class="filter-section">
+    <div class="filter-header" onclick="toggleFilter()">
+      Filter ⌄
+    </div>
+
+    <img 
+      src="Images/supermarket.jfif" 
+      alt="Filter Image" 
+      class="filter-image" 
+      id="filterImage">
+
+    <div class="filter-dropdown" id="filterDropdown">
+      <h3>Types of products</h3>
+  <label><input type="checkbox" checked> Groceries</label>
+  <label><input type="checkbox"> Fresh Fruits</label>
+  <label><input type="checkbox"> Milk & Egg</label>
+  <label><input type="checkbox"> Bakery</label>
+  <label><input type="checkbox"> Vegetables</label>
+  <label><input type="checkbox"> Dry Fruits</label>
+
+  <h3>Special offer</h3>
+  <label><input type="radio" name="offer"> Discount</label>
+  <label><input type="radio" name="offer"> Last minute-deals</label>
+  <label><input type="radio" name="offer"> All-inclusive</label>
+
+  <h3>Prices Section</h3>
+  <label><input type="radio" name="price"> Low to High</label>
+  <label><input type="radio" name="price"> High to Low</label>
+  <label><input type="radio" name="price"> 2500 & Below</label>
+
+  <h3>Ratings</h3>
+  <label><input type="radio" name="rating"> 5 star ★★★★★</label>
+  <label><input type="radio" name="rating"> 4 star & Above</label>
+
+  <button class="submit-btn">Submit</button>
+    </div>
+
+    <!-- <img src="Images/supermarket.jfif" alt="Filter Image" class="filter-image"> -->
+  </aside>
+
+  <!-- RIGHT PRODUCTS SECTION -->
+  <main class="products-sectionc">
+
+    <h2 class="page-titlec">Categories</h2>
+
+    <div class="product-gridc">
+
+      <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/atta.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categoryc">Grocery</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Aashirvaad Atta</h4>
+          <p class="weightc">1kg</p>
+
+          <div class="price-rowc">
+            <span class="price-rowc">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+       <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/cabbage.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categoryc">Vegetables</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Cabbage</h4>
+          <p class="weightc">1kg</p>
+
+          <div class="price-rowc">
+            <span class="pricec">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+
+
+       <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/Fortune-Besan.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categoryc">Grocery</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Fortune Oil</h4>
+          <p class="weightc">250g</p>
+
+          <div class="price-rowc">
+            <span class="pricec">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+
+
+       <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/banana.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categorycc">Fruits</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Banana</h4>
+          <p class="weightc">1kg</p>
+
+          <div class="price-rowc">
+            <span class="pricec">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+
+       <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/choc.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categoryc">Snacks& Sweets</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Box of Chocolate</h4>
+          <p class="weightc">1kg</p>
+
+          <div class="price-rowc">
+            <span class="pricec">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+
+       <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/onion.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categoryc">Vegetables</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Onion</h4>
+          <p class="weightc">1kg</p>
+
+          <div class="price-rowc">
+            <span class="pricec">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+
+       <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/onion.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categoryc">Vegetables</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Onion</h4>
+          <p class="weightc">1kg</p>
+
+          <div class="price-rowc">
+            <span class="pricec">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+
+
+       <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/rice flour.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categoryc">Grocery</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Rice Flour</h4>
+          <p class="weightc">1kg</p>
+
+          <div class="price-rowc">
+            <span class="pricec">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+
+
+       <!-- PRODUCT CARD -->
+      <a href="ShoppingPage.html" class="product-cardc">
+
+        <div class="product-imgc">
+          <span class="badgec">20% off</span>
+          <span class="heartc">♡</span>
+          <img src="Images/pomo.png" alt="">
+        </div>
+
+        <div class="product-detailsc">
+          <div class="top-rowc">
+            <span class="categoryc">Fruits</span>
+            <span class="ratingc">⭐ 4.5</span>
+          </div>
+
+          <h4>Pomogranate</h4>
+          <p class="weightc">1kg</p>
+
+          <div class="price-rowc">
+            <span class="pricec">$200</span>
+            <button class="add-btnc">Add 🛒</button>
+          </div>
+        </div>
+
+      </a>
+      <!-- END CARD -->
+
+
+
+      <!-- COPY ABOVE CARD 8 MORE TIMES (change image/text) -->
+
+    </div>
+  </main>
+
+</section>
+
+<!-- <script src="categories.js"></script> -->
+
+
+
+
+
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col image-col">
+      <img src="Images/girl 1.jfif" alt="Footer Image">
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <img src="Images/logo.png" alt="The Market" class="footer-logo">
+
+      <p class="follow-text">Follow Us On :</p>
+      <div class="social-icons">
+        <img src="Images/facebook.png" alt="">
+        <img src="Images/insta.jfif" alt="">
+        <img src="Images/twitter.png" alt="">
+      </div>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li>About us</li>
+        <li>Blog</li>
+        <li>Contact us</li>
+        <li>Career</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <ul>
+        <li>My Account</li>
+        <li>Track your order</li>
+        <li>Return</li>
+        <li>FAQ</li>
+      </ul>
+
+      <p class="copyright">
+        © 2025 My market. All rights reserved.
+         Terms & Conditions | Privacy Policy
+      </p>
+    </div>
+
+    <!-- Column 5 -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <ul>
+        <li>Privacy</li>
+        <li>User terms & Conditions</li>
+        <li>Return Policy</li>
+      </ul>
+
+      <!-- <p class="policy-links">
+       
+      </p> -->
+    </div>
+
+    <!-- Column 6 -->
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <ul>
+        <li>123-456-789</li>
+        <li>example@gmail.com</li>
+        <li>72, north street</li>
+        <li>Mumbai - 001</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

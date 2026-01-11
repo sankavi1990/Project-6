@@ -1,0 +1,241 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Invoice</title>
+
+  <!-- Nunito Sans Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header class="header">
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="Images/logo.png" alt="The Market Grocery">
+  </div>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" placeholder="Search product category">
+    <span class="search-icon">🔍</span>
+  </div>
+
+  <!-- RIGHT SIDE (Register / Icons) -->
+  <div class="header-right">
+
+    <!-- Register Button -->
+    <!-- <div class="register-btn" id="registerBtn">
+      <button onclick="goToRegister()">Register</button>
+    </div> -->
+
+    <!-- User Icons -->
+   <div class="user-icons" id="userIcons">
+
+      <img src="Images/girl 1.jfif" alt="User" class="user-avatar">
+      <span class="icon heart">♡</span>
+      <span class="icon cart">🛒</span>
+      <span class="icon bell">🔔</span>
+    </div>
+
+  </div>
+
+</header>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <a href="Index.html">Home</a>
+  <a href="Shopping.html">Shopping</a>
+  <a href="Categories.html">Categories</a>
+  <a href="Blogs.html">Blogs</a>
+  <a href="ContactUs.html">Contact us</a>
+  <a href="AboutUs.html">About us</a>
+</nav>
+
+
+
+
+
+
+
+<section class="invoice-page">
+
+  <!-- SECTION 1 : ORDER INFO -->
+  <div class="invoice-top">
+    <div class="order-info">
+      <div>
+        <p class="label">Order ID</p><br>
+        <p>#SJKD456FH</p>
+      </div>
+      <div>
+        <p class="label">Payment Method</p><br>
+        <p>G-PAY</p>
+      </div>
+      <div>
+        <p class="label">Transaction Id</p><br>
+        <p>TF59DHJK</p>
+      </div>
+      <div>
+        <p class="label">Estimate Delivery Date</p><br>
+        <p>28 June 2025</p>
+      </div>
+    </div>
+
+    <button class="download-btn" onclick="window.location.href='DownloadInvoice.html'">
+      Download Invoice
+    </button>
+  </div>
+
+  <!-- SECTION 2 : PRODUCT LIST -->
+  <div class="invoice-products">
+
+    <div class="product-rowi">
+      <img src="Images/atta.png" alt="">
+      <span>Ashirvaad Attaas</span>
+      <span>22 August 2025</span>
+      <span>$200</span>
+    </div>
+
+    <div class="product-rowi">
+      <img src="Images/banana.png" alt="">
+      <span>Fresh Banana</span>
+      <span>22 August 2025</span>
+      <span>$14</span>
+    </div>
+
+    <div class="product-rowi">
+      <img src="Images/cabbage.png" alt="">
+      <span>Cabbage</span>
+      <span>22 August 2025</span>
+      <span>$134</span>
+    </div>
+
+  </div>
+
+  <!-- SECTION 3 : PRICE SUMMARY -->
+  <div class="invoice-summary">
+    <div class="summary-rowi">
+      <span>Shipping</span>
+      <span>$0.00</span>
+    </div>
+    <div class="summary-rowi">
+      <span>Taxes</span>
+      <span>$0.00</span>
+    </div>
+    <div class="summary-rowi">
+      <span>Coupon Discount</span>
+      <span>$100</span>
+    </div>
+  </div>
+
+  <!-- TOTAL -->
+  <div class="invoice-total">
+    <span>Total</span>
+    <span>$248</span>
+  </div>
+
+  <div class="track-btn-wrap">
+    <button class="track-btn" onclick="window.location.href='TrackOrder.html'">
+      Track Order
+    </button>
+  </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col image-col">
+      <img src="Images/girl 1.jfif" alt="Footer Image">
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <img src="Images/logo.png" alt="The Market" class="footer-logo">
+
+      <p class="follow-text">Follow Us On :</p>
+      <div class="social-icons">
+        <img src="Images/facebook.png" alt="">
+        <img src="Images/insta.jfif" alt="">
+        <img src="Images/twitter.png" alt="">
+      </div>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li>About us</li>
+        <li>Blog</li>
+        <li>Contact us</li>
+        <li>Career</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <ul>
+        <li>My Account</li>
+        <li>Track your order</li>
+        <li>Return</li>
+        <li>FAQ</li>
+      </ul>
+
+      <p class="copyright">
+        © 2025 My market. All rights reserved.
+         Terms & Conditions | Privacy Policy
+      </p>
+    </div>
+
+    <!-- Column 5 -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <ul>
+        <li>Privacy</li>
+        <li>User terms & Conditions</li>
+        <li>Return Policy</li>
+      </ul>
+
+      <!-- <p class="policy-links">
+       
+      </p> -->
+    </div>
+
+    <!-- Column 6 -->
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <ul>
+        <li>123-456-789</li>
+        <li>example@gmail.com</li>
+        <li>72, north street</li>
+        <li>Mumbai - 001</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

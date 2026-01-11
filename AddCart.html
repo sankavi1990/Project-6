@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Cart</title>
+
+  <!-- Nunito Sans Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header class="header">
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="Images/logo.png" alt="The Market Grocery">
+  </div>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" placeholder="Search product category">
+    <span class="search-icon">🔍</span>
+  </div>
+
+  <!-- RIGHT SIDE (Register / Icons) -->
+  <div class="header-right">
+
+    <!-- Register Button -->
+    <!-- <div class="register-btn" id="registerBtn">
+      <button onclick="goToRegister()">Register</button>
+    </div> -->
+
+    <!-- User Icons -->
+   <div class="user-icons" id="userIcons">
+
+      <img src="Images/girl 1.jfif" alt="User" class="user-avatar">
+      <span class="icon heart">♡</span>
+      <span class="icon cart">🛒</span>
+      <span class="icon bell">🔔</span>
+    </div>
+
+  </div>
+
+</header>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <a href="Index.html">Home</a>
+  <a href="Shopping.html">Shopping</a>
+  <a href="Categories.html">Categories</a>
+  <a href="Blogs.html">Blogs</a>
+  <a href="ContactUs.html">Contact us</a>
+  <a href="AboutUs.html">About us</a>
+</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- SECTION 1 : STEPS -->
+<section class="steps1">
+  <label><input type="radio" checked> Product card</label>
+  <label><input type="radio" checked> Check out page</label>
+  <label><input type="radio"> Payment page</label>
+</section>
+
+<!-- SECTION 2 -->
+<section class="cart-section1">
+
+  <!-- LEFT SIDE (70%) -->
+  <div class="cart-left1">
+
+    <!-- TABLE HEADER -->
+    <div class="cart-row1 header">
+      <span>Product</span>
+      <span>Names</span>
+      <span>Quantity</span>
+      <span>Subtotal</span>
+    </div>
+
+    <!-- ROW 1 -->
+    <div class="cart-row1">
+      <img src="Images/atta.png" alt="">
+      <span>Ashirvaad Attaas</span>
+      <div class="qty1">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+      <span>$200</span>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="cart-row1">
+      <img src="Images/banana.png" alt="">
+      <span>Fresh Banana</span>
+      <div class="qty1">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+      <span>$14</span>
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="cart-row1">
+      <img src="Images/cabbage.png" alt="">
+      <span>Cabbage</span>
+      <div class="qty1">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+      <span>$134</span>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="cart-actions1">
+      <input type="text" placeholder="Couponcode">
+      <button class="apply1">Apply coupon</button>
+      <span class="clear1">Clear Shopping cart</span>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE (30%) -->
+  <div class="cart-right1">
+    <h3>Order Summary</h3>
+
+    <div class="summary1">
+      <p><span>Items</span><span>3</span></p>
+      <p><span>Subtotal</span><span>$348</span></p>
+      <p><span>Shipping</span><span>Rs.0.00</span></p>
+      <p><span>Taxes</span><span>Rs.0.00</span></p>
+      <p><span>Coupon Discount</span><span>$100</span></p>
+      <hr>
+      <p class="total1"><span>Total</span><span>$248</span></p>
+    </div>
+
+   <button class="checkout-btn1" onclick="goToCheckout()">
+  Proceed to checkout
+</button>
+  </div>
+
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col image-col">
+      <img src="Images/girl 1.jfif" alt="Footer Image">
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <img src="Images/logo.png" alt="The Market" class="footer-logo">
+
+      <p class="follow-text">Follow Us On :</p>
+      <div class="social-icons">
+        <img src="Images/facebook.png" alt="">
+        <img src="Images/insta.jfif" alt="">
+        <img src="Images/twitter.png" alt="">
+      </div>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li>About us</li>
+        <li>Blog</li>
+        <li>Contact us</li>
+        <li>Career</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <ul>
+        <li>My Account</li>
+        <li>Track your order</li>
+        <li>Return</li>
+        <li>FAQ</li>
+      </ul>
+
+      <p class="copyright">
+        © 2025 My market. All rights reserved.
+         Terms & Conditions | Privacy Policy
+      </p>
+    </div>
+
+    <!-- Column 5 -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <ul>
+        <li>Privacy</li>
+        <li>User terms & Conditions</li>
+        <li>Return Policy</li>
+      </ul>
+
+      <!-- <p class="policy-links">
+       
+      </p> -->
+    </div>
+
+    <!-- Column 6 -->
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <ul>
+        <li>123-456-789</li>
+        <li>example@gmail.com</li>
+        <li>72, north street</li>
+        <li>Mumbai - 001</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+<script>
+  function goToCheckout() {
+    window.location.href = "Checkout.html";
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment</title>
+
+  <!-- Nunito Sans Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header class="header">
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="Images/logo.png" alt="The Market Grocery">
+  </div>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" placeholder="Search product category">
+    <span class="search-icon">🔍</span>
+  </div>
+
+  <!-- RIGHT SIDE (Register / Icons) -->
+  <div class="header-right">
+
+    <!-- Register Button -->
+    <!-- <div class="register-btn" id="registerBtn">
+      <button onclick="goToRegister()">Register</button>
+    </div> -->
+
+    <!-- User Icons -->
+   <div class="user-icons" id="userIcons">
+
+      <img src="Images/girl 1.jfif" alt="User" class="user-avatar">
+      <span class="icon heart">♡</span>
+      <span class="icon cart">🛒</span>
+      <span class="icon bell">🔔</span>
+    </div>
+
+  </div>
+
+</header>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <a href="Index.html">Home</a>
+  <a href="Shopping.html">Shopping</a>
+  <a href="Categories.html">Categories</a>
+  <a href="Blogs.html">Blogs</a>
+  <a href="ContactUs.html">Contact us</a>
+  <a href="AboutUs.html">About us</a>
+</nav>
+
+
+
+
+
+
+
+
+
+<section class="payment-page">
+
+  <!-- STEP INDICATOR -->
+  <div class="stepsp">
+    <label><input type="radio" checked> Product card</label>
+    <label><input type="radio" checked> Check out page</label>
+    <label><input type="radio" checked> Payment page</label>
+  </div>
+
+  <!-- ORDER LIST -->
+  <div class="order-listp">
+
+    <!-- ROW 1 -->
+    <div class="order-rowp">
+      <img src="Images/atta.png" alt="Product">
+      <span class="product-namep">Ashirvaad Attaas</span>
+      <span class="order-datep">22 August 2025</span>
+      <span class="pricep">$200</span>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="order-rowp">
+      <img src="Images/banana.png" alt="Product">
+      <span class="product-namep">Fresh Banana</span>
+      <span class="order-datep">22 August 2025</span>
+      <span class="pricep">$14</span>
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="order-rowp">
+      <img src="Images/cabbage.png" alt="Product">
+      <span class="product-namep">Cabbage</span>
+      <span class="order-datep">22 August 2025</span>
+      <span class="pricep">$134</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="payment-section">
+
+  <!-- LEFT : ORDER SUMMARY -->
+  <div class="order-summary">
+    <h3>Order Summary</h3>
+    <hr>
+
+    <div class="summary-row">
+      <span>Items</span><span>3</span>
+    </div>
+    <div class="summary-row">
+      <span>Subtotal</span><span>$348</span>
+    </div>
+    <div class="summary-row">
+      <span>Shipping</span><span>Rs.00.0</span>
+    </div>
+    <div class="summary-row">
+      <span>Taxes</span><span>Rs.00.0</span>
+    </div>
+    <div class="summary-row">
+      <span>Coupen Discount</span><span>$100</span>
+    </div>
+
+    <hr>
+
+    <div class="summary-row total">
+      <strong>Total</strong><strong>$248</strong>
+    </div>
+  </div>
+
+  <!-- RIGHT : PAYMENT OPTIONS -->
+  <div class="payment-options">
+
+  <div id="paymentContent">
+
+    <div class="payment-header" onclick="togglePayment()">
+      <h3>Choose payment</h3>
+      <span id="arrow">⌄</span>
+    </div>
+
+    <div class="payment-dropdown" id="paymentDropdown">
+      <div class="pay-option" onclick="selectPayment('google')">
+        Google Pay <img src="Images/gpay.jfif">
+      </div>
+
+      <div class="pay-option" onclick="selectPayment('phonepe')">
+        Phone Pay <img src="Images/phonepe.png">
+      </div>
+
+      <div class="pay-option" onclick="selectPayment('paypal')">
+        Paypal <img src="Images/paypal.png">
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col image-col">
+      <img src="Images/girl 1.jfif" alt="Footer Image">
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <img src="Images/logo.png" alt="The Market" class="footer-logo">
+
+      <p class="follow-text">Follow Us On :</p>
+      <div class="social-icons">
+        <img src="Images/facebook.png" alt="">
+        <img src="Images/insta.jfif" alt="">
+        <img src="Images/twitter.png" alt="">
+      </div>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li>About us</li>
+        <li>Blog</li>
+        <li>Contact us</li>
+        <li>Career</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <ul>
+        <li>My Account</li>
+        <li>Track your order</li>
+        <li>Return</li>
+        <li>FAQ</li>
+      </ul>
+
+      <p class="copyright">
+        © 2025 My market. All rights reserved.
+         Terms & Conditions | Privacy Policy
+      </p>
+    </div>
+
+    <!-- Column 5 -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <ul>
+        <li>Privacy</li>
+        <li>User terms & Conditions</li>
+        <li>Return Policy</li>
+      </ul>
+
+      <!-- <p class="policy-links">
+       
+      </p> -->
+    </div>
+
+    <!-- Column 6 -->
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <ul>
+        <li>123-456-789</li>
+        <li>example@gmail.com</li>
+        <li>72, north street</li>
+        <li>Mumbai - 001</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+
+<script>
+function togglePayment() {
+  const dropdown = document.getElementById("paymentDropdown");
+  dropdown.style.display =
+    dropdown.style.display === "block" ? "none" : "block";
+}
+
+function selectPayment(method) {
+  const paymentContent = document.getElementById("paymentContent");
+
+  paymentContent.innerHTML = `
+    <div class="payment-details">
+      <h3>Payment Details</h3>
+
+      <p class="upi-title">UPI PAYMENT :</p>
+
+      <div class="upi-icons">
+        <img src="Images/gpay.jfif">
+        <img src="Images/phonepe.png">
+        <img src="Images/paypal.png">
+      </div>
+
+      <button class="enter-btn" onclick="showUPIForm()">Enter a Details</button>
+    </div>
+  `;
+}
+
+function showUPIForm() {
+  const paymentContent = document.getElementById("paymentContent");
+
+  paymentContent.innerHTML = `
+    <div class="upi-form">
+      <h3>Payment Details</h3>
+
+      <label>Enter Name :</label>
+      <input type="text" placeholder="Your Name">
+
+      <label>Enter UPI ID :</label>
+      <input type="text" placeholder="example@upi">
+
+     <button class="confirm-btn" onclick="paymentSuccess()">Confirm payment</button>
+
+    </div>
+  `;
+}
+
+// 
+
+function paymentSuccess() {
+  const paymentContent = document.getElementById("paymentContent");
+
+  paymentContent.innerHTML = `
+    <div class="payment-success">
+      <div class="tick">✔</div>
+      <h3>Payment done successfully</h3>
+    </div>
+  `;
+
+  // Redirect to invoice page after 3 seconds
+  setTimeout(() => {
+    window.location.href = "Invoice.html";
+  }, 3000);
+}
+
+</script>
+
+
+
+</body>
+</html>

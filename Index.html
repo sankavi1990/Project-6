@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Market Grocery</title>
+
+  <!-- Nunito Sans Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header class="header">
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="Images/logo.png" alt="The Market Grocery">
+  </div>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" placeholder="Search product category">
+    <span class="search-icon">🔍</span>
+  </div>
+
+  <!-- RIGHT SIDE (Register / Icons) -->
+  <div class="header-right">
+
+    <!-- Register Button -->
+    <div class="register-btn" id="registerBtn">
+      <button onclick="goToRegister()">Register</button>
+    </div>
+
+    <!-- User Icons -->
+   <div class="user-icons" id="userIcons">
+
+      <img src="Images/girl 1.jfif" alt="User" class="user-avatar">
+      <span class="icon heart">♡</span>
+      <span class="icon cart">🛒</span>
+      <span class="icon bell">🔔</span>
+    </div>
+
+  </div>
+
+</header>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <a href="Index.html">Home</a>
+  <a href="Shopping.html">Shopping</a>
+  <a href="Categories.html">Categories</a>
+  <a href="Blogs.html">Blogs</a>
+  <a href="ContactUs.html">Contact us</a>
+  <a href="AboutUs.html">About us</a>
+</nav>
+
+
+
+<!-- Hero Section -->
+
+<section class="hero-section">
+  <div class="hero-content">
+    <h1>Explore Fresh & Healthy</h1>
+    <h2>Convenience and Trust your way</h2>
+
+    <p>
+      Your trusted online grocery store for quick, easy, and reliable shopping —
+      freshness delivered within hours.
+    </p>
+
+    <div class="hero-actions">
+      <button class="shop-btn">Shop now ➜</button>
+      <span class="enquiry-link" onclick="goToEnquiry()">Enquiry Furniture</span>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="rating-section">
+  <div class="rating-left">
+    <div class="avatars">
+      <img src="Images/girl 1.jfif" alt="">
+      <img src="Images/girl2.jfif" alt="">
+      <img src="Images/girl3.jfif" alt="">
+      <img src="Images/girl4.jfif" alt="">
+    </div>
+
+    <div class="plus-icon">+</div>
+  </div>
+
+  <div class="rating-text">
+    <h3>4.9k Ratings+</h3>
+    <p>Trusted by 50k customers</p>
+  </div>
+</section>
+
+
+<section class="why-choose">
+  <h2 class="section-title">Why Choose Us!</h2>
+
+  <div class="choose-container">
+    <div class="choose-card">
+      <div class="choose-img">
+        <img src="Images/image1.png" alt="">
+      </div>
+      <p>Fresh & Handpicked</p>
+    </div>
+
+    <div class="choose-card">
+      <div class="choose-img">
+        <img src="Images/image2.png" alt="">
+      </div>
+      <p>Fast & Reliable Delivery</p>
+    </div>
+
+    <div class="choose-card">
+      <div class="choose-img">
+        <img src="Images/image3.png" alt="">
+      </div>
+      <p>Affordable Prices</p>
+    </div>
+
+    <div class="choose-card">
+      <div class="choose-img">
+        <img src="Images/image4.png" alt="">
+      </div>
+      <p>Wide Variety</p>
+    </div>
+
+    <div class="choose-card">
+      <div class="choose-img">
+        <img src="Images/image5.png" alt="">
+      </div>
+      <p>Quality & Trust</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="categories">
+  <h2 class="section-title">Categories</h2>
+
+  <div class="category-container">
+    <div class="category-item">
+      <img src="Images/veg.png" alt="">
+      <p>Vegetables</p>
+    </div>
+
+    <div class="category-item">
+      <img src="Images/fruit.png" alt="">
+      <p>Fresh fruits</p>
+    </div>
+
+    <div class="category-item">
+      <img src="Images/milk.png" alt="">
+      <p>Milk & egg</p>
+    </div>
+
+    <div class="category-item">
+      <img src="Images/dryfruit.png" alt="">
+      <p>Dry fruits</p>
+    </div>
+
+    <div class="category-item">
+      <img src="Images/house.png" alt="">
+      <p>House hold</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="deals">
+  <h2 class="section-title">Deals flat 25% off</h2>
+
+  <div class="deals-container">
+    <!-- Left Deal -->
+    <div class="deal-card">
+      <img src="Images/veggie.png" alt="">
+      <p>Fresh vegetables have 25% OFF</p>
+      <button class="shop-btn" onclick="goToShop()">Shop now</button>
+
+    </div>
+
+    <!-- Right Deal -->
+    <div class="deal-card">
+      <img src="Images/fruits.png" alt="">
+      <p>Fresh fruits have 25% OFF</p>
+      <button class="shop-btn" onclick="goToShop()">Shop now</button>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="featured">
+  <h2 class="section-title">Featured products</h2>
+
+  <div class="product-container">
+
+    <!-- Card 1 -->
+    <div class="product-card">
+      <div class="product-img">
+        <span class="discount">20% off</span>
+        <span class="wishlist">♡</span>
+        <img src="Images/strawberry.png" alt="">
+      </div>
+
+      <div class="product-info">
+        <div class="row">
+          <span class="category">Fruits</span>
+          <span class="rating">⭐ 4.5</span>
+        </div>
+
+        <h4>Fresh Strawberry</h4>
+        <p class="qty">500g</p>
+
+        <div class="row price-row">
+          <span class="price">$56</span>
+          <button class="add-btn">Add 🛒</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="product-card">
+      <div class="product-img">
+        <span class="discount">20% off</span>
+        <span class="wishlist">♡</span>
+        <img src="Images/spinach.png" alt="">
+      </div>
+
+      <div class="product-info">
+        <div class="row">
+          <span class="category">Vegetables</span>
+          <span class="rating">⭐ 4.5</span>
+        </div>
+
+        <h4>Fresh combo</h4>
+        <p class="qty">500g</p>
+
+        <div class="row price-row">
+          <span class="price">$56</span>
+          <button class="add-btn">Add 🛒</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="product-card">
+      <div class="product-img">
+        <span class="discount">20% off</span>
+        <span class="wishlist">♡</span>
+        <img src="Images/lemon.png" alt="">
+      </div>
+
+      <div class="product-info">
+        <div class="row">
+          <span class="category">Fruits</span>
+          <span class="rating">⭐ 4.5</span>
+        </div>
+
+        <h4>Fresh lemon</h4>
+        <p class="qty">500g</p>
+
+        <div class="row price-row">
+          <span class="price">$56</span>
+          <button class="add-btn">Add 🛒</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="faq-section">
+  <div class="faq-container">
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <h4>1.) Do you offer free delivery?</h4>
+        <span class="arrow">⌄</span>
+      </div>
+      <div class="faq-answer">
+        <p>
+          Yes, we offer free standard delivery on all orders above ₹5,000.
+          Express and scheduled delivery options are also available at checkout.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <h4>2.) How long will it take to receive my order?</h4>
+        <span class="arrow">⌄</span>
+      </div>
+      <div class="faq-answer">
+        <p>
+          Delivery times vary based on your location and product availability.
+          Most orders are delivered within 5–10 business days.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <h4>3.) Can I return or exchange grocery after purchase?</h4>
+        <span class="arrow">⌄</span>
+      </div>
+      <div class="faq-answer">
+        <p>
+          Yes, you can return eligible items within 7 days of delivery.
+          Items must be unused and in original condition.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <h4>4.) How can I contact customer support?</h4>
+        <span class="arrow">⌄</span>
+      </div>
+      <div class="faq-answer">
+        <p>
+          You can reach us via live chat, email at support@furnishop.com,
+          or call our helpline at 1800-123-4567 (Mon–Sat, 10 AM – 6 PM).
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col image-col">
+      <img src="Images/girl 1.jfif" alt="Footer Image">
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <img src="Images/logo.png" alt="The Market" class="footer-logo">
+
+      <p class="follow-text">Follow Us On :</p>
+      <div class="social-icons">
+        <img src="Images/facebook.png" alt="">
+        <img src="Images/insta.jfif" alt="">
+        <img src="Images/twitter.png" alt="">
+      </div>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li>About us</li>
+        <li>Blog</li>
+        <li>Contact us</li>
+        <li>Career</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <ul>
+        <li>My Account</li>
+        <li>Track your order</li>
+        <li>Return</li>
+        <li>FAQ</li>
+      </ul>
+
+      <p class="copyright">
+        © 2025 My market. All rights reserved.
+         Terms & Conditions | Privacy Policy
+      </p>
+    </div>
+
+    <!-- Column 5 -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <ul>
+        <li>Privacy</li>
+        <li>User terms & Conditions</li>
+        <li>Return Policy</li>
+      </ul>
+
+      <!-- <p class="policy-links">
+       
+      </p> -->
+    </div>
+
+    <!-- Column 6 -->
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <ul>
+        <li>123-456-789</li>
+        <li>example@gmail.com</li>
+        <li>72, north street</li>
+        <li>Mumbai - 001</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+<script>
+  function goToShop() {
+    window.location.href = "Categories.html";
+  }
+</script>
+
+
+</body>
+</html>
